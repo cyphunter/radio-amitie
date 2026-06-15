@@ -1,0 +1,59 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+/playwright-report
+/test-results
+
+# next.js
+/.next/
+/out/
+
+# opennext / cloudflare
+/.open-next/
+/.wrangler/
+.dev.vars
+.dev.vars.local
+cloudflare-env.d.ts
+
+# production
+/build
+
+# misc
+.DS_Store
+Thumbs.db
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env
+.env*.local
+.env
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# IDE
+.idea/
+*.swp
+*.swn
+
+# sources de travail (images brutes, HTML scrapé, spec) — non livrées
+/_assets_src/
+
+# captures de vérification visuelle
+/shots/
+
+# secret du formulaire de contact (clé Resend) — JAMAIS commité
+public/contact.secrets.php
